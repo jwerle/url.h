@@ -451,6 +451,7 @@ url_inspect (const char* url) {
 
 void
 url_data_inspect (const url_data_t* data) {
+  if (!data) return;
   printf("#url =>\n");
   PRINT_MEMBER(protocol);
   PRINT_MEMBER(host);

@@ -70,5 +70,8 @@ main (void) {
   url_free(parsed);
   url_free(gh_parsed);
 
+  url_inspect("");
+  url_data_inspect(NULL);
+
   return 0;
 }
